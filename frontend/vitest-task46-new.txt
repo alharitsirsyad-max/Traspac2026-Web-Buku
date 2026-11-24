@@ -1,0 +1,38 @@
+npm notice run buku-frontend@0.1.0 npx
+npm notice run 'vitest' run __tests__/app/verifikasi-akhir-bisnis.test.tsx --reporter=verbose
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+
+ RUN  v2.1.9 /home/abdul/Projects/Buku/frontend
+
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 1 — Author does not see star form (Keadaan C) > shows helper text instead of star form
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 1 — Author does not see star form (Keadaan C) > does NOT render star rating radiogroup
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 1 — Author does not see star form (Keadaan C) > does NOT render "Kirim penilaian" button
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 1 — Author does not see star form (Keadaan C) > does NOT render identity selection options
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 2 — REVIEW_REQUIRED on message send switches to Keadaan A > shows "Kirim penilaian" after REVIEW_REQUIRED error
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 3 — Anonymous warning and confirmation dialog > anonymous warning banner is visible without user interaction
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 3 — Anonymous warning and confirmation dialog > confirmation dialog appears before first submit
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 3 — Anonymous warning and confirmation dialog > confirmation dialog shows [Ya, kirim] and [Batal] buttons
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 4 — ModalUnggah desktop field order > renders fields in correct order: tampil sebagai, judul, genre, usia, PDF
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 5 — PembacaPDF does NOT fetch on mount > does NOT call GET /stories/:id/read when component mounts
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 5 — PembacaPDF does NOT fetch on mount > renders "Baca cerita" button in idle state
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 5 — PembacaPDF does NOT fetch on mount > calls GET /read only after button click
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 6 — Admin does not see upload button (Navbar) > admin does NOT see "Unggah cerita" link in Navbar
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 6 — Admin does not see upload button (Navbar) > user DOES see "Unggah cerita" link in Navbar
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 6 — Admin does not see upload button (Navbar) > admin does NOT see "Unggah" item in BottomNav
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 6 — Admin does not see upload button (Navbar) > user DOES see "Unggah" item in BottomNav
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 7 — Report status only advances forward > pending status shows "Proses laporan" but NOT "Tandai selesai"
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 7 — Report status only advances forward > processing status shows "Tandai selesai" but NOT "Proses laporan"
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 7 — Report status only advances forward > resolved status shows no action buttons
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 7 — Report status only advances forward > shows "Status tidak bisa dikembalikan" notice
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 8 — BannerPeringatan renders with active countdown > renders warning title "Akunmu akan diblokir"
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 8 — BannerPeringatan renders with active countdown > renders the sanction reason
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 8 — BannerPeringatan renders with active countdown > renders countdown display in hh:mm:ss format
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 8 — BannerPeringatan renders with active countdown > countdown shows non-zero time for future effective_at
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 8 — BannerPeringatan renders with active countdown > renders dismiss button (dismissable per session)
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 8 — BannerPeringatan renders with active countdown > banner uses role="alert" for screen readers
+
+ Test Files  1 passed (1)
+      Tests  26 passed (26)
+   Start at  14:43:35
+   Duration  2.81s (transform 364ms, setup 71ms, collect 178ms, tests 1.35s, environment 499ms, prepare 174ms)
+

@@ -1,0 +1,25 @@
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+
+ RUN  v2.1.9 /home/abdul/Projects/Buku/frontend
+
+ ❯ __tests__/components/ui/SlowServerBanner.test.tsx (5 tests | 2 failed) 10185ms
+   × SlowServerBanner > banner can be dismissed by clicking close 5075ms
+     → Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+   × SlowServerBanner > shows banner again on second slow-response event after dismiss 5031ms
+     → Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  __tests__/components/ui/SlowServerBanner.test.tsx > SlowServerBanner > banner can be dismissed by clicking close
+ FAIL  __tests__/components/ui/SlowServerBanner.test.tsx > SlowServerBanner > shows banner again on second slow-response event after dismiss
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 3 passed (5)
+   Start at  10:44:11
+   Duration  11.32s (transform 57ms, setup 54ms, collect 225ms, tests 10.19s, environment 375ms, prepare 186ms)
+

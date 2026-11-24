@@ -1,0 +1,33 @@
+npm notice run buku-frontend@0.1.0 npx
+npm notice run 'vitest' run __tests__/app/beranda.test.tsx --reporter=verbose
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+
+ RUN  v2.1.9 /home/abdul/Projects/Buku/frontend
+
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > renders "Cerita terbaru" heading (Req 8.1)
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > renders search input (Req 8.1)
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > renders genre chips from API (Req 8.1)
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > renders sort buttons (Req 8.1)
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > shows skeleton cards while loading (Req 8.4)
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > shows story cards when data loads (Req 8.2)
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > links story cards to /cerita/:publicId (Req 8.10)
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > shows empty state when no stories match (Req 8.6)
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > shows "Reset filter" button in empty state when filters are active (Req 8.6)
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > does not show "Reset filter" button when no filters are active
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > "Reset filter" resets all filters (Req 8.7)
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > shows "Muat lebih banyak" button when hasMore is true (Req 8.5)
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > does not show "Muat lebih banyak" when hasMore is false
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > "Muat lebih banyak" calls loadMore (Req 8.5)
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > "Muat lebih banyak" shows loading state while loading more
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > genre chip toggles selected state on click
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > sort "Rating tertinggi" button changes sort when clicked
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > sort "Terbaru" is active by default
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > shows error banner when fetch fails
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > passes q filter to useStories when search changes
+ ✓ __tests__/app/beranda.test.tsx > Beranda (/) > passes sort filter to useStories when changed
+
+ Test Files  1 passed (1)
+      Tests  21 passed (21)
+   Start at  11:30:22
+   Duration  2.70s (transform 186ms, setup 77ms, collect 393ms, tests 958ms, environment 569ms, prepare 299ms)
+

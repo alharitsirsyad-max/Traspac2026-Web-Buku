@@ -1,0 +1,461 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   TOKEN CSS — Sumber Tunggal (DESIGN.md §15)
+   ============================================ */
+:root {
+  /* Netral */
+  --ink: #1F1E1C;
+  --ink-2: #615D59;
+  --ink-3: #6B6660;
+  --placeholder: #A39E98;
+  --paper: #F6F5F4;
+  --surface: #FFFFFF;
+  --white: #FFFFFF;
+  --sunken: #ECEAE7;
+  --line: rgba(31, 30, 28, 0.12);
+
+  /* Aksi & status */
+  --primary: #FFC83D;
+  --primary-press: #F2B31A;
+  --link: #2447E0;
+  --link-tint: #E8EEFF;
+  --success: #14703F;
+  --success-tint: #DDF5E6;
+  --danger: #C7281E;
+  --danger-tint: #FFE0DE;
+  --warning: #8A4300;
+  --warning-tint: #FFF1C7;
+
+  /* Punggung genre */
+  --spine-kunyit: #FFC83D;  --tint-kunyit: #FFF1C7;
+  --spine-sakura: #FF9EC4;  --tint-sakura: #FFE3EE;
+  --spine-langit: #7FA6FF;  --tint-langit: #E8EEFF;
+  --spine-cabai:  #FF6B63;  --tint-cabai:  #FFE0DE;
+  --spine-jingga: #FFA45C;  --tint-jingga: #FFE8D1;
+  --spine-daun:   #6FCF97;  --tint-daun:   #DDF5E6;
+  --spine-abu:    #C9C5BF;  --tint-abu:    #ECEAE7;
+
+  /* Font — var(--loaded-font-*) injected by Next.js from layout.tsx */
+  --font-display: var(--loaded-font-display, 'Bricolage Grotesque', 'Trebuchet MS', 'Segoe UI', sans-serif);
+  --font-body: var(--loaded-font-body, 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif);
+
+  /* Skala tipe (rasio 1.2) */
+  --text-xs:   0.8rem;
+  --text-sm:   0.9rem;
+  --text-base: 1rem;
+  --text-lg:   1.2rem;
+  --text-xl:   1.44rem;
+  --text-2xl:  1.73rem;
+  --text-3xl:  2.07rem;
+  --text-4xl:  2.49rem;
+
+  /* Spasi (basis 4px) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  /* Radius bertingkat */
+  --radius-xs:   4px;
+  --radius-sm:   8px;
+  --radius-md:   14px;
+  --radius-lg:   20px;
+  --radius-pill: 999px;
+  --radius-round: 50%;
+
+  /* Border & bayangan keras (tanpa blur) */
+  --border:    2px solid var(--ink);
+  --shadow-sm: 2px 2px 0 var(--ink);
+  --shadow-md: 4px 4px 0 var(--ink);
+  --shadow-lg: 6px 6px 0 var(--ink);
+
+  /* Gerak */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --ease: ease-out;
+
+  /* Fokus */
+  --focus-ring: 0 0 0 3px var(--link);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* ============================================
+   CSS RESET
+   ============================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  /* Prevent horizontal scroll at all breakpoints (Req 17.1) */
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Guard against any child element causing horizontal overflow */
+  overflow-x: hidden;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ============================================
+   CLASS UTILITY
+   ============================================ */
+
+/* Tombol */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  background-color: var(--primary);
+  color: var(--ink);
+  border: var(--border);
+  box-shadow: var(--shadow-md);
+  border-radius: var(--radius-sm);
+  height: 44px;
+  padding: 0 20px;
+  font-weight: 600;
+  font-size: var(--text-base);
+  font-family: var(--font-body);
+  transition:
+    transform var(--dur-fast) var(--ease),
+    box-shadow var(--dur-fast) var(--ease),
+    background-color var(--dur-fast) var(--ease);
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-lg);
+  background-color: var(--primary-press);
+  text-decoration: none;
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: none;
+}
+
+.btn-primary:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.btn-primary:disabled {
+  background-color: var(--sunken);
+  color: var(--ink-2);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  background-color: var(--surface);
+  color: var(--ink);
+  border: var(--border);
+  box-shadow: var(--shadow-sm);
+  border-radius: var(--radius-sm);
+  height: 44px;
+  padding: 0 20px;
+  font-weight: 600;
+  font-size: var(--text-base);
+  font-family: var(--font-body);
+  transition:
+    transform var(--dur-fast) var(--ease),
+    box-shadow var(--dur-fast) var(--ease);
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-md);
+  text-decoration: none;
+}
+
+.btn-secondary:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: none;
+}
+
+.btn-secondary:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.btn-secondary:disabled {
+  background-color: var(--sunken);
+  color: var(--ink-2);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.btn-danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  background-color: var(--danger);
+  color: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow-sm);
+  border-radius: var(--radius-sm);
+  height: 44px;
+  padding: 0 20px;
+  font-weight: 600;
+  font-size: var(--text-base);
+  font-family: var(--font-body);
+  transition:
+    transform var(--dur-fast) var(--ease),
+    box-shadow var(--dur-fast) var(--ease);
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.btn-danger:hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-md);
+  text-decoration: none;
+}
+
+.btn-danger:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: none;
+}
+
+.btn-danger:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.btn-danger:disabled {
+  background-color: var(--sunken);
+  color: var(--ink-2);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  background-color: transparent;
+  color: var(--ink);
+  border: none;
+  box-shadow: none;
+  border-radius: var(--radius-sm);
+  height: 44px;
+  padding: 0 12px;
+  font-weight: 600;
+  font-size: var(--text-base);
+  font-family: var(--font-body);
+  transition: text-decoration var(--dur-fast) var(--ease);
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.btn-ghost:hover:not(:disabled) {
+  text-decoration: underline;
+}
+
+.btn-ghost:active:not(:disabled) {
+  background-color: var(--sunken);
+}
+
+.btn-ghost:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.btn-ghost:disabled {
+  color: var(--ink-2);
+  cursor: not-allowed;
+}
+
+/* Loading indicator — flat bar (no spinner, no gradient) */
+.btn-loading-bar {
+  display: inline-block;
+  width: var(--space-4);
+  height: 2px;
+  background-color: currentColor;
+  border-radius: var(--radius-xs);
+}
+
+/* Kartu cerita */
+.story-card {
+  background-color: var(--surface);
+  border: var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  transition:
+    transform var(--dur-fast) var(--ease),
+    box-shadow var(--dur-fast) var(--ease);
+}
+
+.story-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Input dasar */
+.input-base {
+  background-color: var(--surface);
+  color: var(--ink);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  min-height: 44px;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  width: 100%;
+  transition: outline var(--dur-fast) var(--ease);
+}
+
+.input-base::placeholder {
+  color: var(--placeholder);
+}
+
+.input-base:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.input-base:disabled {
+  background-color: var(--sunken);
+  color: var(--ink-2);
+  cursor: not-allowed;
+}
+
+/* Skip-to-main-content link (accessibility) */
+.skip-to-main {
+  position: absolute;
+  left: var(--space-3);
+  top: var(--space-3);
+  z-index: 9999;
+  padding: var(--space-2) var(--space-4);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transform: translateY(-200%);
+  transition: transform 0.1s;
+}
+.skip-to-main:focus-visible {
+  transform: translateY(0);
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Focus ring utility */
+.focus-ring:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Heading utility */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+
+/* ============================================
+   SKELETON — opacity blink (DESIGN.md §4.14)
+   Flat --sunken blocks, no shimmer, no gradient.
+   Opacity cycles 1 → 0.6 → 1 slowly.
+   prefers-reduced-motion handled by global rule above.
+   ============================================ */
+@keyframes skeleton-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.skeleton {
+  animation: skeleton-blink 1.5s ease-in-out infinite;
+}
+
+/* ============================================
+   MASCOT SLOT — responsive (DESIGN.md §14)
+   ============================================ */
+
+/* Slots hidden on mobile: mascot-logo, mascot-login */
+.mascot-hidden-mobile {
+  display: none;
+}
+@media (min-width: 768px) {
+  .mascot-hidden-mobile {
+    display: inline-flex;
+  }
+}
+
+/* mascot-empty: 120px mobile, 160px desktop */
+@media (max-width: 767px) {
+  .mascot-mobile-120 {
+    width: calc(var(--space-5) * 5) !important;
+    height: calc(var(--space-5) * 5) !important;
+  }
+}

@@ -1,0 +1,829 @@
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+
+ RUN  v2.1.9 /home/abdul/Projects/Buku/frontend
+
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 1 — Author does not see star form (Keadaan C) > shows helper text instead of star form 473ms
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 1 — Author does not see star form (Keadaan C) > does NOT render star rating radiogroup
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 1 — Author does not see star form (Keadaan C) > does NOT render "Kirim penilaian" button
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 1 — Author does not see star form (Keadaan C) > does NOT render identity selection options
+ × __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 2 — REVIEW_REQUIRED on message send switches to Keadaan A > shows "Kirim penilaian" after REVIEW_REQUIRED error 1271ms
+   → Unable to find role="button" and name `/kirim penilaian/i`
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33maria-label[39m=[32m"Panel penilaian"[39m
+      [33mstyle[39m=[32m"display: flex; flex-direction: column; gap: var(--space-5);"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33maria-label[39m=[32m"Penilaian 3 dari 5 bintang"[39m
+          [33mrole[39m=[32m"img"[39m
+          [33mstyle[39m=[32m"display: inline-flex; gap: var(--space-1); align-items: center;"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"display: inline-flex;"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-star"[39m
+              [33mfill[39m=[32m"var(--primary)"[39m
+              [33mheight[39m=[32m"18"[39m
+              [33mstroke[39m=[32m"var(--ink)"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"18"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<polygon[39m
+                [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"display: inline-flex;"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-star"[39m
+              [33mfill[39m=[32m"var(--primary)"[39m
+              [33mheight[39m=[32m"18"[39m
+              [33mstroke[39m=[32m"var(--ink)"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"18"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<polygon[39m
+                [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"display: inline-flex;"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-star"[39m
+              [33mfill[39m=[32m"var(--primary)"[39m
+              [33mheight[39m=[32m"18"[39m
+              [33mstroke[39m=[32m"var(--ink)"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"18"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<polygon[39m
+                [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"display: inline-flex;"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-star"[39m
+              [33mfill[39m=[32m"var(--surface)"[39m
+              [33mheight[39m=[32m"18"[39m
+              [33mstroke[39m=[32m"var(--ink)"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"18"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<polygon[39m
+                [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"display: inline-flex;"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-star"[39m
+              [33mfill[39m=[32m"var(--surface)"[39m
+              [33mheight[39m=[32m"18"[39m
+              [33mstroke[39m=[32m"var(--ink)"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"18"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<polygon[39m
+                [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<p[39m
+        [33mstyle[39m=[32m"font-family: var(--font-body); font-size: var(--text-sm); color: var(--ink-2); margin: 0px;"[39m
+      [36m>[39m
+        [0mKamu tampil sebagai[0m
+        [0m [0m
+        [36m<strong>[39m
+          [0mtampil dengan namamu[0m
+        [36m</strong>[39m
+        [0m [0m
+        [0m· terkunci[0m
+      [36m</p>[39m
+      [36m<div[39m
+        [33mstyle[39m=[32m"display: flex; flex-direction: column; gap: var(--space-2);"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mfor[39m=[32m":r0:"[39m
+          [33mstyle[39m=[32m"font-family: var(--font-body); font-size: var(--text-sm); font-weight: 600; color: var(--ink);"[39m
+        [36m>[39m
+          [0mPesan[0m
+        [36m</label>[39m
+        [36m<div[39m
+          [33mstyle[39m=[32m"position: relative;"[39m
+        [36m>[39m
+          [36m<textarea[39m
+            [33maria-invalid[39m=[32m"false"[39m
+            [33mclass[39m=[32m"input-base focus-ring"[39m
+            [33mid[39m=[32m":r0:"[39m
+            [33mmaxlength[39m=[32m"2000"[39m
+            [33mplaceholder[39m=[32m"Tulis pesanmu..."[39m
+            [33mrows[39m=[32m"4"[39m
+            [33mstyle[39m=[32m"resize: vertical; min-height: var(--space-9); padding-bottom: var(--space-6);"[39m
+          [36m>[39m
+            [0mPesan saya[0m
+          [36m</textarea>[39m
+          [36m<span[39m
+            [33maria-live[39m=[32m"polite"[39m
+            [33mstyle[39m=[32m"position: absolute; bottom: var(--space-2); right: var(--space-3); font-size: var(--text-xs); color: var(--ink-3); pointer-events: none;"[39m
+          [36m>[39m
+            [0m10[0m
+            [0m / [0m
+            [0m2000[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33maria-busy[39m=[32m"false"[39m
+        [33maria-disabled[39m=[32m"false"[39m
+        [33mclass[39m=[32m"btn-primary"[39m
+      [36m>[39m
+        [0mKirim pesan[0m
+      [36m</button>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<section[39m
+        [33maria-label[39m=[32m"Panel penilaian"[39m
+        [33mstyle[39m=[32m"display: flex; flex-direction: column; gap: var(--space-5);"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"Penilaian 3 dari 5 bintang"[39m
+            [33mrole[39m=[32m"img"[39m
+            [33mstyle[39m=[32m"display: inline-flex; gap: var(--space-1); align-items: center;"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: inline-flex;"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-star"[39m
+                [33mfill[39m=[32m"var(--primary)"[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mstroke[39m=[32m"var(--ink)"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<polygon[39m
+                  [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: inline-flex;"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-star"[39m
+                [33mfill[39m=[32m"var(--primary)"[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mstroke[39m=[32m"var(--ink)"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<polygon[39m
+                  [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: inline-flex;"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-star"[39m
+                [33mfill[39m=[32m"var(--primary)"[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mstroke[39m=[32m"var(--ink)"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<polygon[39m
+                  [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: inline-flex;"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-star"[39m
+                [33mfill[39m=[32m"var(--surface)"[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mstroke[39m=[32m"var(--ink)"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<polygon[39m
+                  [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: inline-flex;"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-star"[39m
+                [33mfill[39m=[32m"var(--surface)"[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mstroke[39m=[32m"var(--ink)"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<polygon[39m
+                  [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+        [36m<p[39m
+          [33mstyle[39m=[32m"font-family: var(--font-body); font-size: var(--text-sm); color: var(--ink-2); margin: 0px;"[39m
+        [36m>[39m
+          [0mKamu tampil sebagai[0m
+          [0m [0m
+          [36m<strong>[39m
+            [0mtampil dengan namamu[0m
+          [36m</strong>[39m
+          [0m [0m
+          [0m· terkunci[0m
+        [36m</p>[39m
+        [36m<div[39m
+          [33mstyle[39m=[32m"display: flex; flex-direction: column; gap: var(--space-2);"[39m
+        [36m>[39m
+          [36m<label[39m
+            [33mfor[39m=[32m":r0:"[39m
+            [33mstyle[39m=[32m"font-family: var(--font-body); font-size: var(--text-sm); font-weight: 600; color: var(--ink);"[39m
+          [36m>[39m
+            [0mPesan[0m
+          [36m</label>[39m
+          [36m<div[39m
+            [33mstyle[39m=[32m"position: relative;"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-invalid[39m=[32m"false"[39m
+              [33mclass[39m=[32m"input-base focus-ring"[39m
+              [33mid[39m=[32m":r0:"[39m
+              [33mmaxlength[39m=[32m"2000"[39m
+              [33mplaceholder[39m=[32m"Tulis pesanmu..."[39m
+              [33mrows[39m=[32m"4"[39m
+              [33mstyle[39m=[32m"resize: vertical; min-height: var(--space-9); padding-bottom: var(--space-6);"[39m
+            [36m>[39m
+              [0mPesan saya[0m
+            [36m</textarea>[39m
+            [36m<span[39m
+              [33maria-live[39m=[32m"polite"[39m
+              [33mstyle[39m=[32m"position: absolute; bottom: var(--space-2); right: var(--space-3); font-size: var(--text-xs); color: var(--ink-3); pointer-events: none;"[39m
+            [36m>[39m
+              [0m10[0m
+              [0m / [0m
+              [0m2000[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+        [36m<button[39m
+          [33maria-busy[39m=[32m"false"[39m
+          [33maria-disabled[39m=[32m"false"[39m
+          [33mclass[39m=[32m"btn-primary"[39m
+        [36m>[39m
+          [0mKirim pesan[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</body>[39m
+[36m</html>[39m
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 3 — Anonymous warning and confirmation dialog > anonymous warning banner is visible without user interaction
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 3 — Anonymous warning and confirmation dialog > confirmation dialog appears before first submit
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 3 — Anonymous warning and confirmation dialog > confirmation dialog shows [Ya, kirim] and [Batal] buttons
+stderr | __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 4 — ModalUnggah desktop field order > renders fields in correct order: tampil sebagai, judul, genre, usia, PDF
+Error: Uncaught [TypeError: window.matchMedia is not a function]
+    at reportException (/home/abdul/Projects/Buku/frontend/node_modules/jsdom/lib/jsdom/living/helpers/runtime-script-errors.js:66:24)
+    at innerInvokeEventListeners (/home/abdul/Projects/Buku/frontend/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:353:9)
+    at invokeEventListeners (/home/abdul/Projects/Buku/frontend/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:286:3)
+    at HTMLUnknownElementImpl._dispatch (/home/abdul/Projects/Buku/frontend/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:233:9)
+    at HTMLUnknownElementImpl.dispatchEvent (/home/abdul/Projects/Buku/frontend/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:104:17)
+    at HTMLUnknownElement.dispatchEvent (/home/abdul/Projects/Buku/frontend/node_modules/jsdom/lib/jsdom/living/generated/EventTarget.js:241:34)
+    at Object.invokeGuardedCallbackDev (/home/abdul/Projects/Buku/frontend/node_modules/react-dom/cjs/react-dom.development.js:4213:16)
+    at invokeGuardedCallback (/home/abdul/Projects/Buku/frontend/node_modules/react-dom/cjs/react-dom.development.js:4277:31)
+    at reportUncaughtErrorInDEV (/home/abdul/Projects/Buku/frontend/node_modules/react-dom/cjs/react-dom.development.js:22877:5)
+    at captureCommitPhaseError (/home/abdul/Projects/Buku/frontend/node_modules/react-dom/cjs/react-dom.development.js:27165:5) TypeError: window.matchMedia is not a function
+    at /home/abdul/Projects/Buku/frontend/components/cerita/ModalUnggah.tsx:483:23
+    at commitHookEffectListMount (/home/abdul/Projects/Buku/frontend/node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+    at commitPassiveMountOnFiber (/home/abdul/Projects/Buku/frontend/node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+    at commitPassiveMountEffects_complete (/home/abdul/Projects/Buku/frontend/node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+    at commitPassiveMountEffects_begin (/home/abdul/Projects/Buku/frontend/node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+    at commitPassiveMountEffects (/home/abdul/Projects/Buku/frontend/node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+    at flushPassiveEffectsImpl (/home/abdul/Projects/Buku/frontend/node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+    at flushPassiveEffects (/home/abdul/Projects/Buku/frontend/node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+    at commitRootImpl (/home/abdul/Projects/Buku/frontend/node_modules/react-dom/cjs/react-dom.development.js:26974:5)
+    at commitRoot (/home/abdul/Projects/Buku/frontend/node_modules/react-dom/cjs/react-dom.development.js:26721:5)
+The above error occurred in the <ModalUnggah> component:
+
+    at ModalUnggah (/home/abdul/Projects/Buku/frontend/components/cerita/ModalUnggah.tsx:498:24)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+
+ × __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 4 — ModalUnggah desktop field order > renders fields in correct order: tampil sebagai, judul, genre, usia, PDF
+   → window.matchMedia is not a function
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 5 — PembacaPDF does NOT fetch on mount > does NOT call GET /stories/:id/read when component mounts
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 5 — PembacaPDF does NOT fetch on mount > renders "Baca cerita" button in idle state
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 5 — PembacaPDF does NOT fetch on mount > calls GET /read only after button click
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 6 — Admin does not see upload button (Navbar) > admin does NOT see "Unggah cerita" link in Navbar
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 6 — Admin does not see upload button (Navbar) > user DOES see "Unggah cerita" link in Navbar
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 6 — Admin does not see upload button (Navbar) > admin does NOT see "Unggah" item in BottomNav
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 6 — Admin does not see upload button (Navbar) > user DOES see "Unggah" item in BottomNav
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 7 — Report status only advances forward > pending status shows "Proses laporan" but NOT "Tandai selesai"
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 7 — Report status only advances forward > processing status shows "Tandai selesai" but NOT "Proses laporan"
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 7 — Report status only advances forward > resolved status shows no action buttons
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 7 — Report status only advances forward > shows "Status tidak bisa dikembalikan" notice
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 8 — BannerPeringatan renders with active countdown > renders warning title "Akunmu akan diblokir"
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 8 — BannerPeringatan renders with active countdown > renders the sanction reason
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 8 — BannerPeringatan renders with active countdown > renders countdown display in hh:mm:ss format
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 8 — BannerPeringatan renders with active countdown > countdown shows non-zero time for future effective_at
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 8 — BannerPeringatan renders with active countdown > renders dismiss button (dismissable per session)
+ ✓ __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 8 — BannerPeringatan renders with active countdown > banner uses role="alert" for screen readers
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 2 — REVIEW_REQUIRED on message send switches to Keadaan A > shows "Kirim penilaian" after REVIEW_REQUIRED error
+TestingLibraryElementError: Unable to find role="button" and name `/kirim penilaian/i`
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33maria-label[39m=[32m"Panel penilaian"[39m
+      [33mstyle[39m=[32m"display: flex; flex-direction: column; gap: var(--space-5);"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33maria-label[39m=[32m"Penilaian 3 dari 5 bintang"[39m
+          [33mrole[39m=[32m"img"[39m
+          [33mstyle[39m=[32m"display: inline-flex; gap: var(--space-1); align-items: center;"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"display: inline-flex;"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-star"[39m
+              [33mfill[39m=[32m"var(--primary)"[39m
+              [33mheight[39m=[32m"18"[39m
+              [33mstroke[39m=[32m"var(--ink)"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"18"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<polygon[39m
+                [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"display: inline-flex;"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-star"[39m
+              [33mfill[39m=[32m"var(--primary)"[39m
+              [33mheight[39m=[32m"18"[39m
+              [33mstroke[39m=[32m"var(--ink)"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"18"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<polygon[39m
+                [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"display: inline-flex;"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-star"[39m
+              [33mfill[39m=[32m"var(--primary)"[39m
+              [33mheight[39m=[32m"18"[39m
+              [33mstroke[39m=[32m"var(--ink)"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"18"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<polygon[39m
+                [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"display: inline-flex;"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-star"[39m
+              [33mfill[39m=[32m"var(--surface)"[39m
+              [33mheight[39m=[32m"18"[39m
+              [33mstroke[39m=[32m"var(--ink)"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"18"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<polygon[39m
+                [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"display: inline-flex;"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-star"[39m
+              [33mfill[39m=[32m"var(--surface)"[39m
+              [33mheight[39m=[32m"18"[39m
+              [33mstroke[39m=[32m"var(--ink)"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"18"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<polygon[39m
+                [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<p[39m
+        [33mstyle[39m=[32m"font-family: var(--font-body); font-size: var(--text-sm); color: var(--ink-2); margin: 0px;"[39m
+      [36m>[39m
+        [0mKamu tampil sebagai[0m
+        [0m [0m
+        [36m<strong>[39m
+          [0mtampil dengan namamu[0m
+        [36m</strong>[39m
+        [0m [0m
+        [0m· terkunci[0m
+      [36m</p>[39m
+      [36m<div[39m
+        [33mstyle[39m=[32m"display: flex; flex-direction: column; gap: var(--space-2);"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mfor[39m=[32m":r0:"[39m
+          [33mstyle[39m=[32m"font-family: var(--font-body); font-size: var(--text-sm); font-weight: 600; color: var(--ink);"[39m
+        [36m>[39m
+          [0mPesan[0m
+        [36m</label>[39m
+        [36m<div[39m
+          [33mstyle[39m=[32m"position: relative;"[39m
+        [36m>[39m
+          [36m<textarea[39m
+            [33maria-invalid[39m=[32m"false"[39m
+            [33mclass[39m=[32m"input-base focus-ring"[39m
+            [33mid[39m=[32m":r0:"[39m
+            [33mmaxlength[39m=[32m"2000"[39m
+            [33mplaceholder[39m=[32m"Tulis pesanmu..."[39m
+            [33mrows[39m=[32m"4"[39m
+            [33mstyle[39m=[32m"resize: vertical; min-height: var(--space-9); padding-bottom: var(--space-6);"[39m
+          [36m>[39m
+            [0mPesan saya[0m
+          [36m</textarea>[39m
+          [36m<span[39m
+            [33maria-live[39m=[32m"polite"[39m
+            [33mstyle[39m=[32m"position: absolute; bottom: var(--space-2); right: var(--space-3); font-size: var(--text-xs); color: var(--ink-3); pointer-events: none;"[39m
+          [36m>[39m
+            [0m10[0m
+            [0m / [0m
+            [0m2000[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33maria-busy[39m=[32m"false"[39m
+        [33maria-disabled[39m=[32m"false"[39m
+        [33mclass[39m=[32m"btn-primary"[39m
+      [36m>[39m
+        [0mKirim pesan[0m
+      [36m</button>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<section[39m
+        [33maria-label[39m=[32m"Panel penilaian"[39m
+        [33mstyle[39m=[32m"display: flex; flex-direction: column; gap: var(--space-5);"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"Penilaian 3 dari 5 bintang"[39m
+            [33mrole[39m=[32m"img"[39m
+            [33mstyle[39m=[32m"display: inline-flex; gap: var(--space-1); align-items: center;"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: inline-flex;"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-star"[39m
+                [33mfill[39m=[32m"var(--primary)"[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mstroke[39m=[32m"var(--ink)"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<polygon[39m
+                  [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: inline-flex;"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-star"[39m
+                [33mfill[39m=[32m"var(--primary)"[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mstroke[39m=[32m"var(--ink)"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<polygon[39m
+                  [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: inline-flex;"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-star"[39m
+                [33mfill[39m=[32m"var(--primary)"[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mstroke[39m=[32m"var(--ink)"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<polygon[39m
+                  [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: inline-flex;"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-star"[39m
+                [33mfill[39m=[32m"var(--surface)"[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mstroke[39m=[32m"var(--ink)"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<polygon[39m
+                  [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: inline-flex;"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-star"[39m
+                [33mfill[39m=[32m"var(--surface)"[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mstroke[39m=[32m"var(--ink)"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mstyle[39m=[32m"display: block; flex-shrink: 0;"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<polygon[39m
+                  [33mpoints[39m=[32m"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+        [36m<p[39m
+          [33mstyle[39m=[32m"font-family: var(--font-body); font-size: var(--text-sm); color: var(--ink-2); margin: 0px;"[39m
+        [36m>[39m
+          [0mKamu tampil sebagai[0m
+          [0m [0m
+          [36m<strong>[39m
+            [0mtampil dengan namamu[0m
+          [36m</strong>[39m
+          [0m [0m
+          [0m· terkunci[0m
+        [36m</p>[39m
+        [36m<div[39m
+          [33mstyle[39m=[32m"display: flex; flex-direction: column; gap: var(--space-2);"[39m
+        [36m>[39m
+          [36m<label[39m
+            [33mfor[39m=[32m":r0:"[39m
+            [33mstyle[39m=[32m"font-family: var(--font-body); font-size: var(--text-sm); font-weight: 600; color: var(--ink);"[39m
+          [36m>[39m
+            [0mPesan[0m
+          [36m</label>[39m
+          [36m<div[39m
+            [33mstyle[39m=[32m"position: relative;"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-invalid[39m=[32m"false"[39m
+              [33mclass[39m=[32m"input-base focus-ring"[39m
+              [33mid[39m=[32m":r0:"[39m
+              [33mmaxlength[39m=[32m"2000"[39m
+              [33mplaceholder[39m=[32m"Tulis pesanmu..."[39m
+              [33mrows[39m=[32m"4"[39m
+              [33mstyle[39m=[32m"resize: vertical; min-height: var(--space-9); padding-bottom: var(--space-6);"[39m
+            [36m>[39m
+              [0mPesan saya[0m
+            [36m</textarea>[39m
+            [36m<span[39m
+              [33maria-live[39m=[32m"polite"[39m
+              [33mstyle[39m=[32m"position: absolute; bottom: var(--space-2); right: var(--space-3); font-size: var(--text-xs); color: var(--ink-3); pointer-events: none;"[39m
+            [36m>[39m
+              [0m10[0m
+              [0m / [0m
+              [0m2000[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+        [36m<button[39m
+          [33maria-busy[39m=[32m"false"[39m
+          [33maria-disabled[39m=[32m"false"[39m
+          [33mclass[39m=[32m"btn-primary"[39m
+        [36m>[39m
+          [0mKirim pesan[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</body>[39m
+[36m</html>[39m
+ ❯ Proxy.waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ __tests__/app/verifikasi-akhir-bisnis.test.tsx:121:11
+    119| 
+    120|     // After REVIEW_REQUIRED, State A "Kirim penilaian" should appear
+    121|     await waitFor(() => {
+       |           ^
+    122|       expect(screen.getByRole('button', { name: /kirim penilaian/i }))…
+    123|     })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  __tests__/app/verifikasi-akhir-bisnis.test.tsx > Rule 4 — ModalUnggah desktop field order > renders fields in correct order: tampil sebagai, judul, genre, usia, PDF
+TypeError: window.matchMedia is not a function
+ ❯ components/cerita/ModalUnggah.tsx:483:23
+    481|   useEffect(() => {
+    482|     if (typeof window === 'undefined') return
+    483|     const mq = window.matchMedia('(max-width: 639px)')
+       |                       ^
+    484|     setIsMobile(mq.matches)
+    485|     const handler = (e: MediaQueryListEvent) => setIsMobile(e.matches)
+ ❯ commitHookEffectListMount node_modules/react-dom/cjs/react-dom.development.js:23189:26
+ ❯ commitPassiveMountOnFiber node_modules/react-dom/cjs/react-dom.development.js:24970:11
+ ❯ commitPassiveMountEffects_complete node_modules/react-dom/cjs/react-dom.development.js:24930:9
+ ❯ commitPassiveMountEffects_begin node_modules/react-dom/cjs/react-dom.development.js:24917:7
+ ❯ commitPassiveMountEffects node_modules/react-dom/cjs/react-dom.development.js:24905:3
+ ❯ flushPassiveEffectsImpl node_modules/react-dom/cjs/react-dom.development.js:27078:3
+ ❯ flushPassiveEffects node_modules/react-dom/cjs/react-dom.development.js:27023:14
+ ❯ commitRootImpl node_modules/react-dom/cjs/react-dom.development.js:26974:5
+ ❯ commitRoot node_modules/react-dom/cjs/react-dom.development.js:26721:5
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 24 passed (26)
+   Start at  13:01:42
+   Duration  5.76s (transform 746ms, setup 133ms, collect 396ms, tests 3.19s, environment 915ms, prepare 375ms)
+

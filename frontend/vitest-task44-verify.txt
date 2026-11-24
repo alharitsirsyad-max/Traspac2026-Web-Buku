@@ -1,0 +1,13 @@
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+
+ RUN  v2.1.9 /home/abdul/Projects/Buku/frontend
+
+ ✓ __tests__/components/ui/Banner.test.tsx (18 tests) 134ms
+ ✓ __tests__/app/admin-summary.test.tsx (9 tests) 195ms
+ ✓ __tests__/app/beranda.test.tsx (21 tests) 578ms
+
+ Test Files  3 passed (3)
+      Tests  48 passed (48)
+   Start at  10:41:44
+   Duration  1.89s (transform 250ms, setup 149ms, collect 783ms, tests 907ms, environment 1.40s, prepare 562ms)
+
