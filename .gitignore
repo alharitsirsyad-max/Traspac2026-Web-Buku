@@ -1,6 +1,9 @@
 # Kiro IDE files
 .kiro/
 
+# GitHub Actions workflows (optional - remove if you want CI)
+.github/
+
 # Dependencies
 node_modules/
 
